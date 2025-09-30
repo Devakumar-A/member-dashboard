@@ -1,0 +1,192 @@
+/* Font */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f0f0ff, #e0d0ff);
+}
+
+/* ===== Gradient Animation for login background ===== */
+/* Gradient background animation */
+@keyframes gradient-x {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+/* Center login card */
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+.min-h-screen {
+  display: grid;
+  place-items: center;
+}
+
+/* Add hover gradient to buttons */
+button {
+  background: linear-gradient(45deg, #7f00ff, #e100ff);
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(127,0,255,0.6);
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 15s ease infinite;
+}
+
+/* Typewriter effect */
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blink-caret {
+  50% { border-color: transparent; }
+}
+.animate-typewriter {
+  overflow: hidden;
+  border-right: 3px solid white;
+  white-space: nowrap;
+  animation: typewriter 3s steps(20) 1 forwards, blink-caret 0.75s step-end infinite;
+}
+
+/* Glow for card */
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255,255,255,0.3); }
+  50% { box-shadow: 0 0 40px rgba(255,255,255,0.6); }
+}
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+.shadow-glow {
+  box-shadow: 0 0 25px rgba(255,255,255,0.5);
+}
+
+/* Glowing text */
+.glow-text {
+  text-shadow:
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #ff00ff,
+    0 0 30px #ff00ff,
+    0 0 40px #ff00ff;
+}
+
+
+/* ===== Glassmorphism Card ===== */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+}
+
+/* ===== Buttons ===== */
+button {
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== Input fields ===== */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="file"] {
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 10px;
+  background: rgba(255,255,255,0.2);
+  color: #333;
+  transition: all 0.3s ease;
+}
+input:focus {
+  outline: none;
+  border-color: #7f00ff;
+  box-shadow: 0 0 10px rgba(127,0,255,0.4);
+}
+
+/* ===== Task Card Styling ===== */
+.task-card {
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  background: #ffffffee;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.task-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+.task-completed {
+  border-left: 6px solid #22c55e;
+  background-color: #dcfce7;
+}
+
+/* ===== Progress Bar ===== */
+.progress-bar {
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  height: 10px;
+  overflow: hidden;
+}
+.progress-bar-inner {
+  height: 100%;
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  width: 0;
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* ===== Table Styling for Leader Dashboard ===== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.table th, .table td {
+  padding: 12px 20px;
+  text-align: left;
+}
+.table th {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  color: white;
+}
+.table tr:hover {
+  background-color: #f0f4ff;
+}
+.table .status-completed {
+  color: #22c55e;
+  font-weight: bold;
+}
+.table .status-notcompleted {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+/* ===== Utility Classes ===== */
+.text-gradient {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.shadow-lg {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
